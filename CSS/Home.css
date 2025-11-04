@@ -1,0 +1,36 @@
+/* ======== Home.css ======== */
+.content {
+  margin-top: 80px;
+  text-align: center;
+}
+
+h2 {
+  font-size: 24px;
+  color: #222;
+  margin-bottom: 20px;
+}
+
+.film-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 20px;
+  padding: 10px;
+}
+
+.film-card {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+  padding: 10px;
+  text-align: center;
+  transition: transform 0.2s;
+}
+
+.film-card:hover {
+  transform: translateY(-5px);
+}
+
+.film-card img {
+  width: 100%;
+  border-radius: 8px;
+}

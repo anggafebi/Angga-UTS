@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🏠 Home - Film Populer</title>
+  <link rel="stylesheet" href="../CSS/Home.css">
+</head>
+<body>
+
+  <div id="navbar-placeholder"></div>
+
+  <script>
+    async function loadNavbar() {
+      try {
+        const res = await fetch("../HTML/Navbar.html");
+        const html = await res.text();
+        document.getElementById("navbar-placeholder").innerHTML = html;
+
+        // Tambahkan CSS
+        const css = document.createElement("link");
+        css.rel = "stylesheet";
+        css.href = "../CSS/Navbar.css";
+        document.head.appendChild(css);
+
+        // Jalankan script Navbar.js secara manual
+        const script = document.createElement("script");
+        script.src = "../js/Navbar.js";
+        script.onload = () => {
+          console.log("✅ Navbar.js berhasil dimuat dan dijalankan");
+        };
+        document.body.appendChild(script);
+      } catch (err) {
+        console.error("❌ Gagal memuat Navbar:", err);
+      }
+    }
+
+    loadNavbar();
+  </script>
+
+
+  <div class="content">
+    <h2>🎬 Film Paling Populer</h2>
+    <div id="filmContainer" class="film-grid"></div>
+  </div>
+
+  <script src="../js/Home.js" defer></script>
+</body>
+</html>

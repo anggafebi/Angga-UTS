@@ -1,0 +1,212 @@
+[
+  {
+    "title": "Avengers: Endgame",
+    "genre": "Action",
+    "year": 2019,
+    "rating": 9.2,
+    "poster": "https://image.tmdb.org/t/p/w500/ulzhLuWrPK07P1YkdWQLZnQh1JL.jpg"
+  },
+  {
+    "title": "Interstellar",
+    "genre": "Sci-Fi",
+    "year": 2014,
+    "rating": 9.0,
+    "poster": "https://image.tmdb.org/t/p/w500/rAiYTfKGqDCRIIqo664sY9XZIvQ.jpg"
+  },
+  {
+    "title": "Inception",
+    "genre": "Sci-Fi",
+    "year": 2010,
+    "rating": 8.8,
+    "poster": "https://image.tmdb.org/t/p/w500/edv5CZvWj09upOsy2Y6IwDhK8bt.jpg"
+  },
+  {
+    "title": "The Dark Knight",
+    "genre": "Action",
+    "year": 2008,
+    "rating": 9.1,
+    "poster": "https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg"
+  },
+  {
+    "title": "The Batman",
+    "genre": "Action",
+    "year": 2022,
+    "rating": 8.5,
+    "poster": "https://image.tmdb.org/t/p/w500/74xTEgt7R36Fpooo50r9T25onhq.jpg"
+  },
+  {
+  "title": "Oppenheimer",
+  "genre": "Biography",
+  "year": 2023,
+  "rating": 9.3,
+  "poster": "https://jambiekspres.disway.id/upload/0265a98f5d29be78947d030196f4d27d.jpg"
+},
+  {
+    "title": "Barbie",
+    "genre": "Comedy",
+    "year": 2023,
+    "rating": 7.6,
+    "poster": "https://image.tmdb.org/t/p/w500/iuFNMS8U5cb6xfzi51Dbkovj7vM.jpg"
+  },
+  {
+    "title": "Dune",
+    "genre": "Sci-Fi",
+    "year": 2021,
+    "rating": 8.4,
+    "poster": "https://image.tmdb.org/t/p/w500/d5NXSklXo0qyIYkgV94XAgMIckC.jpg"
+  },
+  {
+    "title": "Dune: Part Two",
+    "genre": "Sci-Fi",
+    "year": 2024,
+    "rating": 8.8,
+    "poster": "https://image.tmdb.org/t/p/w500/8bcoRX3hQRHufLPSDREdvr3YMXx.jpg"
+  },
+  {
+    "title": "Joker",
+    "genre": "Thriller",
+    "year": 2019,
+    "rating": 8.7,
+    "poster": "https://image.tmdb.org/t/p/w500/udDclJoHjfjb8Ekgsd4FDteOkCU.jpg"
+  },
+  {
+    "title": "Spider-Man: No Way Home",
+    "genre": "Action",
+    "year": 2021,
+    "rating": 8.4,
+    "poster": "https://image.tmdb.org/t/p/w500/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg"
+  },
+  {
+    "title": "Doctor Strange in the Multiverse of Madness",
+    "genre": "Action",
+    "year": 2022,
+    "rating": 7.5,
+    "poster": "https://image.tmdb.org/t/p/w500/wRnbWt44nKjsFPrqSmwYki5vZtF.jpg"
+  },
+  {
+    "title": "Black Panther: Wakanda Forever",
+    "genre": "Action",
+    "year": 2022,
+    "rating": 7.8,
+    "poster": "https://image.tmdb.org/t/p/w500/sv1xJUazXeYqALzczSZ3O6nkH75.jpg"
+  },
+  {
+    "title": "Guardians of the Galaxy Vol. 3",
+    "genre": "Action",
+    "year": 2023,
+    "rating": 8.6,
+    "poster": "https://image.tmdb.org/t/p/w500/r2J02Z2OpNTctfOSN1Ydgii51I3.jpg"
+  },
+  {
+    "title": "Shang-Chi and the Legend of the Ten Rings",
+    "genre": "Action",
+    "year": 2021,
+    "rating": 7.9,
+    "poster": "https://image.tmdb.org/t/p/w500/1BIoJGKbXjdFDAqUEiA2VHqkK1Z.jpg"
+  },
+  {
+    "title": "Avatar: The Way of Water",
+    "genre": "Sci-Fi",
+    "year": 2022,
+    "rating": 8.1,
+    "poster": "https://image.tmdb.org/t/p/w500/t6HIqrRAclMCA60NsSmeqe9RmNV.jpg"
+  },
+  {
+    "title": "The Matrix Resurrections",
+    "genre": "Sci-Fi",
+    "year": 2021,
+    "rating": 6.8,
+    "poster": "https://image.tmdb.org/t/p/w500/8c4a8kE7PizaGQQnditMmI1xbRp.jpg"
+  },
+  {
+    "title": "Tenet",
+    "genre": "Sci-Fi",
+    "year": 2020,
+    "rating": 7.7,
+    "poster": "https://image.tmdb.org/t/p/w500/k68nPLbIST6NP96JmTxmZijEvCA.jpg"
+  },
+  {
+    "title": "Parasite",
+    "genre": "Thriller",
+    "year": 2019,
+    "rating": 9.0,
+    "poster": "https://image.tmdb.org/t/p/w500/7IiTTgloJzvGI1TAYymCfbfl3vT.jpg"
+  },
+  {
+    "title": "1917",
+    "genre": "War",
+    "year": 2019,
+    "rating": 8.3,
+    "poster": "https://image.tmdb.org/t/p/w500/iZf0KyrE25z1sage4SYFLCCrMi9.jpg"
+  },
+  {
+    "title": "The Irishman",
+    "genre": "Crime",
+    "year": 2019,
+    "rating": 7.9,
+    "poster": "https://image.tmdb.org/t/p/w500/wfPHdfofBD5PN96dV96a51B3Ja2.jpg"
+  },
+  {
+    "title": "Knives Out",
+    "genre": "Mystery",
+    "year": 2019,
+    "rating": 8.0,
+    "poster": "https://image.tmdb.org/t/p/w500/pThyQovXQrw2m0s9x82twj48Jq4.jpg"
+  },
+  {
+    "title": "Glass Onion: A Knives Out Mystery",
+    "genre": "Mystery",
+    "year": 2022,
+    "rating": 7.7,
+    "poster": "https://image.tmdb.org/t/p/w500/vDGr1YdrlfbU9wxTOdpf3zChmv9.jpg"
+  },
+  {
+    "title": "John Wick: Chapter 4",
+    "genre": "Action",
+    "year": 2023,
+    "rating": 8.9,
+    "poster": "https://image.tmdb.org/t/p/w500/vZloFAK7NmvMGKE7VkF5UHaz0I.jpg"
+  },
+  {
+    "title": "Mission: Impossible - Dead Reckoning",
+    "genre": "Action",
+    "year": 2023,
+    "rating": 8.2,
+    "poster": "https://image.tmdb.org/t/p/w500/NNxYkU70HPurnNCSiCjYAmacwm.jpg"
+  },
+  {
+    "title": "Top Gun: Maverick",
+    "genre": "Action",
+    "year": 2022,
+    "rating": 8.9,
+    "poster": "https://image.tmdb.org/t/p/w500/62HCnUTziyWcpDaBO2i1DX17ljH.jpg"
+  },
+  {
+    "title": "Frozen II",
+    "genre": "Animation",
+    "year": 2019,
+    "rating": 7.4,
+    "poster": "https://image.tmdb.org/t/p/w500/pjeMs3yqRmFL3giJy4PMXWZTTPa.jpg"
+  },
+  {
+    "title": "Encanto",
+    "genre": "Animation",
+    "year": 2021,
+    "rating": 7.6,
+    "poster": "https://image.tmdb.org/t/p/w500/4j0PNHkMr5ax3IA8tjtxcmPU3QT.jpg"
+  },
+  {
+    "title": "Coco",
+    "genre": "Animation",
+    "year": 2017,
+    "rating": 8.9,
+    "poster": "https://image.tmdb.org/t/p/w500/gGEsBPAijhVUFoiNpgZXqRVWJt2.jpg"
+  },
+  {
+    "title": "Soul",
+    "genre": "Animation",
+    "year": 2020,
+    "rating": 8.5,
+    "poster": "https://image.tmdb.org/t/p/w500/hm58Jw4Lw8OIeECIq5qyPYhAeRJ.jpg"
+  }
+]

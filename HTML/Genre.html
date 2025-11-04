@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🎭 Genre Film</title>
+  <link rel="stylesheet" href="../CSS/Genre.css">
+</head>
+<body>
+  <div id="navbar-placeholder"></div>
+
+  <div class="content">
+    <h2>🎭 Pilih Genre Film</h2>
+    <div id="genreContainer" class="genre-container"></div>
+    <div id="filmContainer" class="film-container"></div>
+  </div>
+
+  <script>
+    fetch("../HTML/Navbar.html")
+      .then(res => res.text())
+      .then(html => {
+        document.getElementById("navbar-placeholder").innerHTML = html;
+        const css = document.createElement("link");
+        css.rel = "stylesheet";
+        css.href = "../CSS/Navbar.css";
+        document.head.appendChild(css);
+        const js = document.createElement("script");
+        js.src = "../js/Navbar.js";
+        document.body.appendChild(js);
+      });
+  </script>
+
+  <script src="../js/Genre.js" defer></script>
+</body>
+</html>

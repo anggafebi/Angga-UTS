@@ -1,0 +1,29 @@
+<!-- ======== Navbar.html ======== -->
+<link rel="stylesheet" href="../CSS/Navbar.css">
+<script src="../js/Navbar.js" defer></script>
+
+<!-- Sidebar -->
+<div id="sidebar" class="sidebar">
+  <a href="javascript:void(0)" class="closebtn" onclick="toggleSidebar()">×</a>
+  <a href="home.html">Home</a>
+  <a href="genre.html">Genre</a>
+  <a href="tahun.html">Tahun</a>
+  <a href="populer.html">Populer</a>
+</div>
+
+<!-- ======== Navbar.html ======== -->
+<div class="navbar">
+  <button class="openbtn" onclick="toggleSidebar()">☰</button>
+
+  <div class="search-wrapper">
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="Cari film..." />
+      <button id="searchBtn" class="search-btn">🔍</button>
+    </div>
+    <div id="searchResults" class="search-results"></div>
+  </div>
+</div>
+
+
+
+<div id="overlay"></div>
